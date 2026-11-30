@@ -40,7 +40,7 @@ To find and fix crashes, Zapload uses **Firebase Crashlytics** (by Google). When
 How Google handles Firebase data: https://firebase.google.com/support/privacy
 
 ## 7. Purchases
-Zapload Pro, which removes ads, is sold through **Google Play**. Payment details are handled by Google; we never see your card or payment information. The app checks your purchase status with Google Play to remove ads for Pro users.
+Zapload Pro, which removes ads and unlocks extra download features, is sold through **Google Play**. Payment details are handled by Google; we never see your card or payment information. The app checks your purchase status with Google Play to turn on Pro for Pro users.
 
 ## 8. Permissions
 
