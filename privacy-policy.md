@@ -1,7 +1,7 @@
 # Zapload: Video Downloader — Privacy Policy
 
-**Effective date:** 30 November 2026
-**Developer:** BangLabs
+**Effective date:** 30 November 2026  
+**Developer:** BangLabs  
 **Contact:** dev.sahadat@gmail.com
 
 Zapload is a download manager with a built-in browser for Android. This policy explains what happens to your information when you use the app.
@@ -40,12 +40,13 @@ To find and fix crashes, Zapload uses **Firebase Crashlytics** (by Google). When
 How Google handles Firebase data: https://firebase.google.com/support/privacy
 
 ## 7. Purchases
-Zapload Pro, which removes ads, is sold through **Google Play**. Payment details are handled by Google; we never see your card or payment information. The app checks your purchase status with Google Play to turn Pro features on.
+Zapload Pro, which removes ads, is sold through **Google Play**. Payment details are handled by Google; we never see your card or payment information. The app checks your purchase status with Google Play to remove ads for Pro users.
 
 ## 8. Help & feedback
 If you send feedback from the app, we receive what you write and, if you choose to attach it, a diagnostic log. Download links are included **only if you tick the box** to add them. We use this only to answer you and fix problems.
 
 ## 9. Permissions
+
 | Permission | Why |
 |---|---|
 | Notifications | Show download progress with Pause/Resume buttons |
