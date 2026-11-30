@@ -30,7 +30,7 @@ The free version of Zapload shows ads served by **Google AdMob**: one small bann
 - your IP address and the approximate location derived from it,
 - information about ad views and taps, and basic device information.
 
-In the EEA, the UK, Switzerland and other regions where it is required, Zapload asks for your consent (via Google's consent message) before ads are loaded. You can change your choice at any time in **Settings › Ad privacy choices**. You can also reset or delete your advertising ID in Android settings.
+In the EEA, the UK, Switzerland and other regions where it is required, Zapload asks for your consent (via Google's consent message) before ads are loaded. Where this applies, you can change your choice at any time in **Settings › Help, feedback & about › Ad privacy choices**. You can also reset or delete your advertising ID in Android settings.
 
 How Google uses this data: https://policies.google.com/technologies/partner-sites
 
@@ -42,30 +42,29 @@ How Google handles Firebase data: https://firebase.google.com/support/privacy
 ## 7. Purchases
 Zapload Pro, which removes ads, is sold through **Google Play**. Payment details are handled by Google; we never see your card or payment information. The app checks your purchase status with Google Play to remove ads for Pro users.
 
-## 8. Help & feedback
-If you send feedback from the app, we receive what you write and, if you choose to attach it, a diagnostic log. Download links are included **only if you tick the box** to add them. We use this only to answer you and fix problems.
-
-## 9. Permissions
+## 8. Permissions
 
 | Permission | Why |
 |---|---|
 | Notifications | Show download progress with Pause/Resume buttons |
 | Foreground service / user-initiated data transfer | Keep downloads running when the app is in the background |
 | Run at startup | Resume unfinished downloads after the phone restarts |
-| Internet / network state / Wi-Fi state | Download files, load web pages, follow your Wi-Fi-only setting |
-| Advertising ID | Ads only (added by Google Mobile Ads SDK) |
+| Internet / network state | Download files, load web pages, follow your Wi-Fi-only setting |
+| Keep device awake (wake lock) | Let a running download finish while the screen is off |
+| Storage (Android 8 and 9 only) | Save downloaded files to your Download folder |
+| Advertising ID and ad services (ad ID, attribution, topics) | Ads only (added by Google Mobile Ads SDK) |
 | Google Play billing | Buy Zapload Pro |
 
-Zapload does not request access to your photos, videos, contacts or location. It saves files through Android's standard storage system.
+Zapload does not request access to your photos, videos, contacts or location. On Android 10 and later it saves files through Android's standard storage system without any storage permission.
 
-## 10. Deleting your data
-Removing a download from the list keeps the file unless you choose to delete it too. Clearing history in the browser removes it from your phone. Uninstalling Zapload deletes all of its app data from your phone (files you downloaded stay in your Download folder). To ask about crash reports or feedback you sent, email us.
+## 9. Deleting your data
+Removing a download from the list keeps the file unless you choose to delete it too. Clearing history in the browser removes it from your phone. Uninstalling Zapload deletes all of its app data from your phone (files you downloaded stay in your Download folder). To ask about crash reports, email us.
 
-## 11. Children
+## 10. Children
 Zapload is not directed at children under 13 and does not knowingly collect information from children.
 
-## 12. Changes
+## 11. Changes
 If this policy changes, the new version will be published at this URL and in the app with a new effective date.
 
-## 13. Contact
+## 12. Contact
 Questions about this policy: dev.sahadat@gmail.com
